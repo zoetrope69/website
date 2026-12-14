@@ -5,7 +5,7 @@ date: 2019-10-15
 title: When should you warn people about content at an event?
 description: Content warnings are useful but are they actually warning people?
 emoji: 🗣️⚠️
-image: /images/event-content-warnings.jpg
+image: /images/posts/event-content-warnings.jpg
 ---
 
 Content warnings help some people prepare or avoid certain content. An example may be: "violence", "mental health" or "food".

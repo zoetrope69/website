@@ -5,7 +5,7 @@ const renderPostListItem = (item) => {
   const { date, description, emoji, externalLink, page, title } = item;
 
   return `
-    <li class="item">
+    <li class="item item--post">
       <a href="${externalLink || page.url}">
         <span class="item__media">
           ${getItemMedia(item)}

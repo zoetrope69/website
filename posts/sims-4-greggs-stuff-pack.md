@@ -5,10 +5,10 @@ date: 2020-08-19
 title: "Sims 4: Unofficial Greggs Stuff Pack"
 description: This is a work-in-progress stuff pack to make your very own UK-based bakery chain Greggs in the Sims.
 emoji: 🥯
-image: /images/sims-4-greggs-stuff-pack/stuff-pack-shop-image.jpg
+image: /images/posts/sims-4-greggs-stuff-pack/stuff-pack-shop-image.jpg
 ---
 
-<img src="/images/sims-4-greggs-stuff-pack/stuff-pack-shop-image.jpg" alt="Fake Greggs Stuff Pack image. It has the Greggs sign, and two people in the Greggs apron and uniforms." loading="lazy" />
+<img src="/images/posts/sims-4-greggs-stuff-pack/stuff-pack-shop-image.jpg" alt="Fake Greggs Stuff Pack image. It has the Greggs sign, and two people in the Greggs apron and uniforms." loading="lazy" />
 
 This is a work-in-progress stuff pack to make your very own [UK-based bakery chain Greggs](https://www.greggs.co.uk/) in the Sims.
 
@@ -34,8 +34,8 @@ Download and unzip into your Sims 4 mods folder.
 
 I don't like that there are 'feminine' and 'masculine' labels when it really means does the model have breasts but this is how Sims 4 labels them in game...
 
-<img src="/images/sims-4-greggs-stuff-pack/uniform-masculine.jpg" alt="Front and back of the masculine uniform. The uniform is black polo and trousers with a bright red apron. There is a hat that has the Greggs yellow squares logo." loading="lazy" />
-<img src="/images/sims-4-greggs-stuff-pack/uniform-feminine.jpg" alt="Front and back of the feminine uniform. The uniform is black polo and trousers with a bright red apron. There is a hat that has the Greggs yellow squares logo." loading="lazy" />
+<img src="/images/posts/sims-4-greggs-stuff-pack/uniform-masculine.jpg" alt="Front and back of the masculine uniform. The uniform is black polo and trousers with a bright red apron. There is a hat that has the Greggs yellow squares logo." loading="lazy" />
+<img src="/images/posts/sims-4-greggs-stuff-pack/uniform-feminine.jpg" alt="Front and back of the feminine uniform. The uniform is black polo and trousers with a bright red apron. There is a hat that has the Greggs yellow squares logo." loading="lazy" />
 
 ### Build mode
 
@@ -43,7 +43,7 @@ _Search for 'greggs'_
 
 - **Greggs sign**: Signage for your Greggs. (Requires Get to Work expansion pack)
 
-<img src="/images/sims-4-greggs-stuff-pack/sign-closeup.jpg" alt="Close up of the Greggs shop sign. It uses Simlish instead of English but looks the same as the Greggs logo otherwise." loading="lazy" />
+<img src="/images/posts/sims-4-greggs-stuff-pack/sign-closeup.jpg" alt="Close up of the Greggs shop sign. It uses Simlish instead of English but looks the same as the Greggs logo otherwise." loading="lazy" />
 
 ## Game Requirements
 

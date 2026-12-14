@@ -22,13 +22,27 @@ const ratingToTextMap = {
   5.0: "★★★★★",
 };
 
+const getImage = (image) => {
+  return `
+    <img
+      src="${image}"
+      alt=""
+      loading="lazy"
+    />
+  `;
+};
+
 const renderFilmListItem = (item) => {
-  const { page, rating, title, dateWatched, isSpoiler, isFavourite, isRewatch } = item.data;
+  const { image, page, rating, title, dateWatched, isSpoiler, isFavourite, isRewatch } = item.data;
   const review = item.rawInput;
 
   return `
-    <li class="item">
+    <li class="item item--film">
       <a href="${page.url}">
+        ${image ? `         
+          <span class="item__media">
+            ${getImage(image)}
+          </span>` : ''}
         <span class="item__content">
             <span class="item__details">
                 ${dateWatched ?

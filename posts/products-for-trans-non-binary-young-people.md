@@ -5,7 +5,7 @@ date: 2019-10-17
 title: Creating products for young trans and non-binary people
 description: An issue with many products I see is they can exclude young people of different genders
 emoji: 🏳️‍⚧️💛💜
-image: /images/products-for-trans-non-binary-young-people.png
+image: /images/posts/products-for-trans-non-binary-young-people.png
 ---
 
 <div class="warning">
@@ -43,7 +43,7 @@ This is growing more and more with young people. Just over 1 in 4 (27%) of Calif
 
 In a product there could be a gender form that asks:
 
-<img src="/images/gender-form-radios.png" alt="A form with the heading 'What is your gender?'. There are three radio buttons: 'Boy', 'Girl' and 'Prefer not to say'" loading="lazy">
+<img src="/images/posts/gender-form-radios.png" alt="A form with the heading 'What is your gender?'. There are three radio buttons: 'Boy', 'Girl' and 'Prefer not to say'" loading="lazy">
 
 If a non-binary/questioning child was to use this form it could be quite distressing. Not being represented can make them feel that it isn’t valid to be who they are.
 
@@ -51,7 +51,7 @@ Ideally it's recommended to not ask for gender at all. Apart from services like 
 
 But if you were to have to implement something on gender, you could have a free text box that let's you enter your gender as you want to. There is more work in the backend to clean and categorise data but it means people aren't limited to fixed choices.
 
-<img src="/images/gender-form-text-input.png" alt="A text input with the label 'What is your gender?'." loading="lazy">
+<img src="/images/posts/gender-form-text-input.png" alt="A text input with the label 'What is your gender?'." loading="lazy">
 
 ## Won't this cost money to do?
 

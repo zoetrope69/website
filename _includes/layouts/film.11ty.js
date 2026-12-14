@@ -17,6 +17,14 @@ const ratingToTextMap = {
 
 function film(data) {
   data.content = `
+    ${data.image ? `
+      <img
+        class="main__background"
+        src="${data.image}"
+        alt=""
+        loading="lazy"
+      />
+      ` : ''}
     <article class="article">
       <div class="article__info">
         ${data.rating ? `
@@ -42,12 +50,12 @@ function film(data) {
         </time>` : ''}
       <div class="article__content">
         ${data.isSpoiler ? `
-        <div class="spoiler-wrap">
-          <details class="spoiler-wrap__details">
-            <summary class="spoiler-wrap__details__button">👀 Toggle spoiler</summary>
-            <span class="spoiler-wrap__details__content">${data.content}</span>
+        <div class="spoiler">
+          <details class="spoiler__details">
+            <summary class="spoiler__details__button">👀 Toggle spoiler</summary>
+            <span class="spoiler__details__content">${data.content}</span>
           </details>
-          <div class="spoiler-wrap__blurred" aria-hidden="true">${data.content}</div>
+          <div class="spoiler__blurred" aria-hidden="true">${data.content}</div>
         </div>
         ` : data.content}
       </div>

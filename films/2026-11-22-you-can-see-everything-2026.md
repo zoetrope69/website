@@ -11,6 +11,7 @@ rating: 4.5
 isFavourite: true
 isRewatch: false
 isSpoiler: true
+image: /images/films/you-can-see-everything-2026.jpg
 ---
 
 only real thing between nathan and liz is that nathan shows us how hes manipulating people
