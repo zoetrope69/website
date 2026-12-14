@@ -1,11 +1,11 @@
 ---
 layout: layouts/base.11ty.js
-title: About z
+title: About Zoe
 permalink: /
 sitemapChangeFrequency: "daily"
 ---
 
-I'm z, pronouns they/them, and I like making stuff <span aria-hidden="true">🤹‍♂️🔌🎨</span>.
+I'm Zoe, pronouns they/them, and I like making stuff <span aria-hidden="true">🤹‍♂️🔌🎨</span>.
 
 Check out <a href="/posts">some stuff I wrote</a> a while ago <span aria-hidden="true">📝</span>.
 

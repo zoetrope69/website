@@ -1,5 +1,5 @@
 ---
-layout: layouts/item-list.11ty.js
+layout: layouts/post-list.11ty.js
 title: Posts
 permalink: /posts/
 ---

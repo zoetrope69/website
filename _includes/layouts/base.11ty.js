@@ -6,6 +6,16 @@ const getShareImage = (data) => {
   return `${data.metadata.url}${data.image}`;
 };
 
+const renderPagination = (data) => {
+  return `
+    <nav class="pagination" aria-labelledby="pagination">
+      <h2 class="pagination__heading hidden-visually" id="pagination">Pagination</h2>
+      ${data.pagination.href.previous ? `<a class="pagination__link pagination__link--previous" href="${data.pagination.href.previous}">Newer</a>` : `<div></div>`}
+      ${data.pagination.href.next ? `<a class="pagination__link pagination__link--next" href="${data.pagination.href.next}">Older</a>` : `<div></div>`}
+    </nav>
+  `;
+}
+
 function base(data, that = this) {
   const { metadata, page } = data;
 
@@ -15,14 +25,11 @@ function base(data, that = this) {
     <!DOCTYPE html>
     <html lang="en">
       <head>
-        <title>${data.title} | ${metadata.title} - ${
-    metadata.description
-  }</title>
-
+        <title>${data.title} | ${metadata.title} - ${metadata.description}</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ddd">
-        <meta name="generator" content="${ that.eleventy.generator }">
+        <meta name="generator" content="${that.eleventy.generator}">
 
         <link rel="icon" href="/images/icons/notepad-16x16.png" />
         <link rel="icon" sizes="192x192" href="/images/icons/notepad-192x192.png">
@@ -46,9 +53,7 @@ function base(data, that = this) {
         <!-- Twitter -->
         <meta property="twitter:card" content="summary">
         <meta property="twitter:url" content="${metadata.url}${page.url}">
-        <meta property="twitter:title" content="${data.title} | ${
-    metadata.title
-  }">
+        <meta property="twitter:title" content="${data.title} | ${metadata.title}">
         <meta property="twitter:description" content="${
           data.description || metadata.description
         }">
@@ -88,15 +93,25 @@ function base(data, that = this) {
                     Posts
                   </a>
                 </li>
+                <li class="header__nav__list__item">
+                  <a href="/films/">
+                    <span aria-hidden="true">🍿</span>
+                    Films
+                  </a>
+                </li>
               </ul>
             </nav>
           </header>
 
-          <main class="main" id="main">
-            <h1>${data.title}</h1>
+          <div class="main" id="main">
+            <main>
+              <h1 class="main__title">${data.title}</h1>
 
-            ${data.content}
-          </main>
+              ${data.content}
+            </main>
+
+            ${data.pagination ? renderPagination(data) : ''}
+          </div>
 
           <footer class="footer">
             Last built on ${that.getUTCDateTime()} UTC.
