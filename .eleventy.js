@@ -1,6 +1,5 @@
 const getStyles = require("./functions/styles");
 const getLastFMArtists = require("./functions/lastfm");
-const getLatestLetterboxDiaryEntry = require("./functions/letterboxd");
 
 module.exports = (eleventyConfig) => {
   // Copy different directories and files
@@ -21,21 +20,6 @@ module.exports = (eleventyConfig) => {
     }
 
     return ` I've been listening to ${artists}.`;
-  });
-  eleventyConfig.addShortcode("latestLetterboxdFilm", async function () {
-    const letterboxdDiaryEntry = await getLatestLetterboxDiaryEntry();
-
-    if (!letterboxdDiaryEntry) {
-      return "";
-    }
-
-    const { film, rating, uri, isRewatch } = letterboxdDiaryEntry;
-
-    const watchedString = isRewatch ? "rewatched" : "watched";
-    const lastFilmString = `The last film I ${watchedString} was ${film.title}`;
-    const ratingString = `<a href="${uri}">I rated it <span aria-label="${rating.score}/5 stars">${rating.text}</span></a>`;
-
-    return ` ${lastFilmString}, ${ratingString} <span aria-hidden="true">🝿🤔</span>.`;
   });
 
   return {
