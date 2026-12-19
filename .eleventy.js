@@ -1,7 +1,11 @@
+const { eleventyImageTransformPlugin } = require("@11ty/eleventy-img");
+
 const getStyles = require("./functions/styles");
 const getLastFMArtists = require("./functions/lastfm");
 
 module.exports = (eleventyConfig) => {
+  eleventyConfig.addPlugin(eleventyImageTransformPlugin);
+
   // Copy different directories and files
   eleventyConfig.addPassthroughCopy("downloads");
   eleventyConfig.addPassthroughCopy("images");

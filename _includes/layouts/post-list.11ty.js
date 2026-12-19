@@ -58,6 +58,7 @@ const getItemMedia = (item) => {
       width="200"
       height="150"
       loading="lazy"
+      eleventy:ignore
     />
   `;
 };

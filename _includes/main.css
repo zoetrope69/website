@@ -1,3 +1,8 @@
+:root {
+  --link-color: #0000b2;
+  --border-color:  #f2f2d8;
+}
+
 *::before,
 *,
 *::after {
@@ -21,7 +26,7 @@ body {
 
 a,
 .spoiler__details__button {
-  color: #0000b2;
+  color: var(--link-color);
   text-decoration: none;
   font-weight: bold;
   box-shadow: 0 0 0 2px transparent;
@@ -32,8 +37,8 @@ a:focus,
 .spoiler__details__button:hover,
 .spoiler__details__button:focus {
   outline: none;
-  background-color: #0000b2;
-  box-shadow: 0 0 0 2px #0000b2;
+  background-color: var(--link-color);
+  box-shadow: 0 0 0 2px var(--link-color);
   color: #fff;
 }
 
@@ -356,7 +361,7 @@ hr {
   margin-top: 0.25em;
   margin-bottom: 1em;
 
-  border: 1px solid #f2f2d8;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
 
   overflow: hidden;
@@ -399,6 +404,7 @@ hr {
 }
 
 .item__media {
+  background-color: var(--border-color);
   display: block;
 }
 
@@ -406,16 +412,14 @@ hr {
   display: none;
 }
 
-.item__media > * {
+.item__media picture,
+.item__media picture img,
+.item__media video {
   display: block;
 }
 
 .items .item--post .item__media > * {
   width: 200px;
-}
-
-.items .item--film .item__media > * {
-  width: 100px;
 }
 
 .item__details,
@@ -449,8 +453,8 @@ hr {
 
 .item > a:hover .item__title,
 .item > a:focus .item__title {
-  background-color: #0000b2;
-  box-shadow: 0 0 0 2px #0000b2;
+  background-color: var(--link-color);
+  box-shadow: 0 0 0 2px var(--link-color);
 }
 
 .item__description {
@@ -474,7 +478,7 @@ hr {
   }
 }
 
-@media (min-width: 500px) {
+@media (min-width: 400px) {
   .items .item__media {
     display: block;
   }

@@ -1,35 +1,14 @@
 const { format: dateFormat } = require("date-fns");
 const baseLayout = require("./base.11ty");
-
-const ratingToTextMap = {
-  0: "None",
-  0.5: "½",
-  1.0: "★",
-  1.5: "★½",
-  2.0: "★★",
-  2.5: "★★½",
-  3.0: "★★★",
-  3.5: "★★★½",
-  4.0: "★★★★",
-  4.5: "★★★★½",
-  5.0: "★★★★★",
-};
+const { ratingToStar, getFilmImage } = require('../../functions/helpers.js');
 
 function film(data) {
   data.content = `
-    ${data.image ? `
-      <img
-        class="main__background"
-        src="${data.image}"
-        alt=""
-        loading="lazy"
-      />
-      ` : ''}
     <article class="article">
       <div class="article__info">
         ${data.rating ? `
           <p class="article__rating" aria-label="${data.rating}/5 stars">
-            ${ratingToTextMap[data.rating]}
+            ${ratingToStar(data.rating)}
           </p>  
         ` : ''}
         ${data.isFavourite ? `
@@ -58,6 +37,7 @@ function film(data) {
           <div class="spoiler__blurred" aria-hidden="true">${data.content}</div>
         </div>
         ` : data.content}
+        ${getFilmImage({ data, isLarge: true, widths: 300 })}
       </div>
       <div class="article__author">
         <h2>About z</h2>

@@ -2895,19 +2895,6 @@
     "isFavourite": false
   },
   {
-    "id": "2023-01-06-the-queens-gambit-2020",
-    "name": "The Queen's Gambit",
-    "year": "2020",
-    "date": {
-      "watched": "2023-01-06",
-      "published": "2023-01-06"
-    },
-    "rating": 3,
-    "isFavourite": false,
-    "isRewatch": false,
-    "isSpoiler": false
-  },
-  {
     "id": "2023-01-06-the-menu-2022",
     "name": "The Menu",
     "year": "2022",
